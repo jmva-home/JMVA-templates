@@ -99,7 +99,7 @@ The abstract should be short, informative, and avoid external references as much
 
 \section{Introduction\label{sec:1}}
 
-Start typing your introduction here. Put the work in relation to previously published results. Clearly state what is new. Include a short plan of the paper at the end, referring to sections. For example, the methods are given in Section~\ref{sec:2}. In Section~\ref{sec:3} are the results. Our concluding remarks are given in Section~\ref{sec:4}. Only use AI to check grammer, punctuation, spelling, and language. Do NOT use AI to structure your text. It should be a personal and intellectual introduction. Avoid explicitly describing the contribution of the paper; it is sufficient to inform the reader what is new
+Start typing your introduction here. Put the work in relation to previously published results and state what is new. Avoid explicitly describing the contribution of the paper; it is sufficient to inform the reader about what is new. Include a short plan of the paper at the end, referring to sections. For example, the methods are given in Section~\ref{sec:2}. In Section~\ref{sec:3} are the results. Our concluding remarks are given in Section~\ref{sec:4}. Only use AI to check grammar, punctuation, spelling, and language. Do NOT use AI to structure your text. It should be a personal and intellectual introduction.
 
 \medskip
 For subsections, use the following
@@ -110,16 +110,16 @@ Try to avoid three level subheadings.
 
 \section{Methods\label{sec:2}}
 
-Here are our methods. Often it is natural to define notion and notations in this section.
+Here are our methods. Often it is natural to define notions and notation in this section.
 
 \section{Results\label{sec:3}}
 
-Here are our results. The results should usually be presented as theorems, propositions, together with their proofs.
+Here are our results. The results should usually be presented as lemmas, theorems, propositions, corollaries together with their proofs.
 
 \begin{theorem}\label{thm:example} Assume .....
 \end{theorem}
 
-Note that there are two types of proof environments.
+Note that there are two types of proof environment.
 
 \begin{Proof}
 Assume \( x > 0 \). Then \( x^2 > 0 \), which completes the proof. Proofs are important
@@ -140,11 +140,11 @@ Other theorem-style environments are
 \end{corollary}
 
 \smallskip
-\begin{definition}Assume ..... Note that text is upshaped.
+\begin{definition}Assume ..... Note that the text is up-shaped.
 \end{definition}
-\begin{remark} Assume ..... Note that text is upshaped.
+\begin{remark} Assume ..... Note that the text is up-shaped.
 \end{remark}
-\begin{example} Assume .....  Note that text is upshaped.
+\begin{example} Assume .....  Note that the text is up-shaped.
 \end{example}
 
 If possible, bundle assumptions.
@@ -309,7 +309,7 @@ Instead of using the Appendix one can introduce a new section "Technical details
 \item[$\bullet$]  Number only those equations that are referred to in the text.
 \item[$\bullet$] Enumerations should list the first and last element only, i.e., write $\{1, \ldots, n\}$ (NOT $\{1, 2, \ldots , n\}$). Also do not use $\cdots$ in enumerations. Write $i\in\{1,\ldots, n\}$ instead of $i=1,\ldots, n$.
 \item[$\bullet$] Respect the following priority rules for fences $[\{()\}]$ unless the fences have a special meaning, i.e., write $\E{X(t)}$ (some authors use $\E[X(t)]$ which is acceptable). If you refer to the set ${1,\ldots, n}$, don't write $(1,\ldots, n)$, because in the latter two contexts, $\{\}$ and $()$ have conventional meanings.
-\item[$\bullet$] Use $^\top$ for transposition (NOT $'$, $^T$, $^\tau$ or $^\dagger$) and $\ln$ for $log$, unless you mean $log_{10}$ .
+\item[$\bullet$] Use $^\top$ for transposition (NOT $'$, $^T$, $^\tau$ or $^\dagger$) and $\ln$ for $log$, unless you mean ${\rm log_{10}}$ .
 \item[$\bullet$] Symbols like $\sup$, $\inf$, $\max$, $\min$, E, Var, Cov, Corr, diag, trace (or tr), etc.~should be in Roman characters (NOT in italics).
 \item[$\bullet$] Use ${\rm P}$ for probability, so that it prints "{\rm P}" in Roman characters.
 \item[$\bullet$] Avoid the symbol "l", always use $\ell$ if you need an "ell".
@@ -319,7 +319,7 @@ Instead of using the Appendix one can introduce a new section "Technical details
 \item[$\bullet$] "cf." means "compare to", NOT "refer to". If you mean "refer to", write "see".
 \item[$\bullet$] Avoid in-line fractions; if you need one, write them in the form $a/b$ rather than $\frac{a}{b}$.
 \item[$\bullet$] Concerning the references and the bibliography:
-Papers should be referred by AUTHOR (YEAR), where appropriate;
+Papers should be referred by author (year), where appropriate;
 in lists of references, order papers chronologically, oldest first, (use "cite", e.g., \cite{anderson1993totally} or \cite{andersson,lauritzen1996graphical,gratzer2002general}); "et al." should be in Roman characters, NOT in italic; the bibliography should list the papers in alphabetical order:
 \item[$\bullet$] When referring to the software R, always use \textsf{R}, even in references. Packages should be typeset as \texttt{...}
 \end{description}
